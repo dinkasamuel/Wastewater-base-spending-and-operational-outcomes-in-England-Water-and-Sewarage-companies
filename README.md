@@ -93,7 +93,7 @@ An association is called "clear" only if the 95% range excludes zero **and** the
 ├── Notebook/
 │   ├── Reproducible analysis.ipynb                Full analysis
 │   └── uml scripts/                               Source code for the UML diagrams
-├── requirements.txt                               Python packages
+├── Requirements.txt                               Python packages
 └── README.md
 ```
 
@@ -102,7 +102,7 @@ An association is called "clear" only if the 95% range excludes zero **and** the
 You need Python 3.13. From the project folder, run:
 
 ```bash
-pip install -r requirements.txt
+pip install -r Requirements.txt
 jupyter lab
 ```
 
